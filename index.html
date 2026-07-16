@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>rvyyftdeiii.com</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    background:rgba(15,23,42,.95);
+    padding:18px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:100;
+}
+
+.logo{
+    color:#ff3b3b;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#3b82f6;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#dc2626,#2563eb);
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero span{
+    color:#ffd166;
+}
+
+.hero p{
+    margin:20px auto;
+    max-width:700px;
+    line-height:1.6;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    background:white;
+    color:#2563eb;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+section{
+    padding:90px 10%;
+}
+
+h2{
+    text-align:center;
+    color:#3b82f6;
+    margin-bottom:40px;
+    font-size:35px;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 2fr;
+    gap:40px;
+    align-items:center;
+}
+
+.profile{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    background:linear-gradient(#ef4444,#2563eb);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:90px;
+    margin:auto;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(59,130,246,.5);
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111827;
+}
+
+.social a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+}
+
+.social a:hover{
+    color:#ef4444;
+}
+
+@media(max-width:768px){
+
+.about{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+nav{
+display:none;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">PORTFOLIO</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">Tentang</a>
+<a href="#skill">Skill</a>
+<a href="#project">Project</a>
+<a href="#contact">Kontak</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>Halo, Saya <span>Achmad Riviandi Maulana</span></h1>
+
+<p>
+Seorang pelajar dari SMA 1 Rantau yang memiliki minat pada dunia teknologi,
+pemrograman, dan desain web modern.
+</p>
+
+<a href="#about" class="btn">Lihat Portofolio</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2>Tentang Saya</h2>
+
+<div class="about">
+
+<div class="profile">
+👨
+</div>
+
+<div>
+
+<p>
+Saya adalah seorang pelajar yang senang mempelajari teknologi,
+saat ini saya masih mempelajari bahasa HTML.
+</p>
+
+<br>
+
+<p>
+Hobi saya adalah belajar coding, bermain game, mendengarkan musik,
+dan terus mengembangkan kemampuan di bidang teknologi.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="skill">
+
+<h2>Keahlian</h2>
+
+<div class="skills">
+
+<div class="card">
+<h3>HTML</h3>
+<p>Website Responsive</p>
+</div>
+
+<div class="card">
+<h3>CSS</h3>
+<p>Modern UI Design</p>
+</div>
+
+<div class="card">
+<h3>JavaScript</h3>
+<p>Interaktif</p>
+</div>
+
+<div class="card">
+<h3>Python</h3>
+<p>Dasar Pemrograman</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="project">
+
+<h2>Project</h2>
+
+<div class="project-grid">
+
+<div class="project">
+<h3>Website Login</h3>
+<p>Membuat halaman login menggunakan HTML, CSS, dan JavaScript.</p>
+</div>
+
+<div class="project">
+<h3>Portofolio</h3>
+<p>Membuat website portofolio modern yang responsif.</p>
+</div>
+
+<div class="project">
+<h3>Aplikasi Python</h3>
+<p>Program sederhana menggunakan Python.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Kontak</h2>
+
+<div style="text-align:center">
+
+<p>Email : rvyyftdeiii@gmail.com</p>
+
+<p>Instagram : @rvyyftdeiii._</p>
+
+<p>GitHub : github.com/rvyydeiii</p>
+
+<br>
+
+<div class="social">
+
+<a href="#">Instagram</a>
+
+<a href="#">GitHub</a>
+
+<a href="#">LinkedIn</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Achmad Riviandi. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
